@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#160e09">
+        <!-- Page metadata / search and social previews -->
+        <title>NOVA Coffee | Specialty Coffee &amp; Interactive Experience</title>
+        <meta name="description" content="Explore NOVA Coffee, a fictional specialty coffee brand with a signature menu, scroll-driven animation, and an interactive coffee customization lab.">
+        <meta name="robots" content="index, follow, max-image-preview:large">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="NOVA Coffee">
+        <meta property="og:title" content="NOVA Coffee | A ritual worth savoring">
+        <meta property="og:description" content="From bean to cup: discover cinematic motion, specialty coffee and an interactive coffee lab in this portfolio concept.">
+        <meta property="og:locale" content="en_US">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="NOVA Coffee | A ritual worth savoring">
+        <meta name="twitter:description" content="A creative specialty coffee portfolio concept with interactive motion and a coffee lab.">
+        <link rel="canonical" href="https://maxi7x.github.io/nova-coffee/">
+        <meta property="og:url" content="https://maxi7x.github.io/nova-coffee/">
+        <meta property="og:image" content="https://maxi7x.github.io/nova-coffee/assets/preview.png">
+        <meta property="og:image:alt" content="NOVA Coffee storefront preview">
+        <meta name="twitter:image" content="https://maxi7x.github.io/nova-coffee/assets/preview.png">
+
+        <!-- Brand icon and external connections -->
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+        <link rel="preconnect" href="https://images.unsplash.com">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+
+        <!-- 01. Accessibility and scroll progress -->
+        <a class="skip" href="#main">Skip to content</a>
+        <div class="progress" id="progress" aria-hidden="true"></div>
+
+        <!-- 02. Header and navigation -->
+        <header class="header">
+            <a class="brand" href="#home" aria-label="NOVA home">NOVA<span>.</span><small>SPECIALTY COFFEE</small></a>
+            <nav id="nav" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#menu">Coffee</a>
+                <a href="#story">Our story</a>
+                <a href="#film">Experience</a>
+                <a href="#lab">The lab</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button id="motion" class="motion-btn" aria-pressed="false" title="Pause or resume motion">Ⅱ <span>Motion</span></button>
+                <button id="bagOpen" class="bag-btn">Bag <b id="bagCount">0</b></button>
+                <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+            </div>
+        </header>
+        <main id="main">
+            <noscript>
+                <p class="noscript-notice">JavaScript is disabled. The animated experience, menu filters, coffee lab and demo bag require JavaScript.</p>
+            </noscript>
+
+            <!-- 03. Hero / live Canvas illustration -->
+            <section class="hero" id="home">
+                <div class="hero-copy">
+                    <p class="kicker"><i></i> SPECIALTY COFFEE / THE DAILY RITUAL</p>
+                    <h1>
+                        <span class="line"><span>Awaken your</span></span>
+                        <span class="line"><span>senses with</span></span>
+                        <span class="line"><span class="accent">every sip.</span></span>
+                    </h1>
+                    <p class="hero-description">Discover exceptional coffee, thoughtfully crafted from bean to cup. A little moment of extraordinary in every day.</p>
+                    <a class="cta" href="#menu">Explore our coffees <span aria-hidden="true">↗</span></a>
+                    <p class="hero-signature"><span aria-hidden="true">✦</span> Carefully selected. Beautifully brewed.</p>
+                </div>
+                <div class="hero-art" id="heroArt">
+                    <div class="art-grid" aria-hidden="true"></div>
+                    <div class="hero-disc" aria-hidden="true"></div>
+                    <div class="art-top">
+                        <span>FIG. 01 / THE DAILY RITUAL</span>
+                        <span>● LIVE OBJECT</span>
+                    </div>
+                    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+                    <div class="art-bottom">
+                        <span>DESIGNED TO BE FELT.</span>
+                        <span>01 — 03</span>
+                    </div>
+                    <div class="art-stamp" aria-hidden="true">
+                        <span>BEAN<br/>TO<br/>CUP.</span>
+                        ✳
+                    </div>
+                </div>
+                <div class="hero-foot">
+                    <span>01 / THE DAILY RITUAL</span>
+                    <span>SCROLL TO EXPLORE <b>↓</b></span>
+                    <span>CONCEPT / 2026</span>
+                </div>
+            </section>
+
+            <!-- 04. Featured coffees -->
+            <section class="featured" aria-label="Featured coffee">
+                <a class="featured-card" href="#menu">
+                    <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&amp;fit=crop&amp;w=240&amp;q=82" alt="" width="88" height="88" loading="lazy" decoding="async">
+                    <div>
+                        <span class="featured-label">SIGNATURE COFFEE</span>
+                        <h2>Espresso</h2>
+                        <p>$3.00</p>
+                    </div>
+                    <span class="featured-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="featured-card" href="#menu">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&amp;fit=crop&amp;w=240&amp;q=82" alt="" width="88" height="88" loading="lazy" decoding="async">
+                    <div>
+                        <span class="featured-label">SIGNATURE COFFEE</span>
+                        <h2>Cappuccino</h2>
+                        <p>$4.50</p>
+                    </div>
+                    <span class="featured-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="featured-card" href="#menu">
+                    <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?auto=format&amp;fit=crop&amp;w=240&amp;q=82" alt="" width="88" height="88" loading="lazy" decoding="async">
+                    <div>
+                        <span class="featured-label">SIGNATURE COFFEE</span>
+                        <h2>Cafe Latte</h2>
+                        <p>$4.00</p>
+                    </div>
+                    <span class="featured-arrow" aria-hidden="true">↗</span>
+                </a>
+            </section>
+
+            <!-- 05. Coffee catalog and category filters -->
+            <section class="menu section" id="menu">
+                <div class="section-top reveal">
+                    <span>02 / THE COLLECTION</span>
+                    <span>ROASTED WITH CARE ✳</span>
+                </div>
+                <div class="menu-heading reveal">
+                    <div>
+                        <p class="eyebrow">FIND YOUR FAVORITE</p>
+                        <h2>Our signature <em>coffees.</em></h2>
+                    </div>
+                    <p>Explore our collection, crafted to deliver rich flavors and a memorable coffee experience.</p>
+                </div>
+                <div class="menu-tools reveal">
+                    <div class="filters" role="group" aria-label="Filter drinks">
+                        <button data-filter="all" aria-pressed="true">All</button>
+                        <button data-filter="hot" aria-pressed="false">Hot</button>
+                        <button data-filter="cold" aria-pressed="false">Cold</button>
+                    </div>
+                    <span id="productCount">04 DRINKS</span>
+                </div>
+                <div id="menuGrid" class="menu-grid"></div>
+                <noscript>
+                    <ul class="noscript-menu">
+                        <li>Espresso — $3.00</li>
+                        <li>Cappuccino — $4.50</li>
+                        <li>Cafe Latte — $4.00</li>
+                        <li>Iced Coffee — $5.00</li>
+                    </ul>
+                </noscript>
+            </section>
+
+            <!-- 06. Brand story -->
+            <section class="story section" id="story">
+                <div class="section-top reveal">
+                    <span>03 / OUR STORY</span>
+                    <span>FROM FARM TO CUP</span>
+                </div>
+                <div class="story-grid">
+                    <div class="story-copy reveal">
+                        <p class="eyebrow">FROM PASSION TO PERFECTION</p>
+                        <h2>More than<br/><em>just coffee.</em></h2>
+                        <p>At NOVA, coffee is a ritual. We celebrate the small details that bring warmth, character, and care to every cup.</p>
+                        <p>From carefully selected beans to the final pour, our story is about slowing down and making the everyday feel extraordinary.</p>
+                        <a class="cta" href="#film">Discover our process <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <figure class="story-image reveal">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" srcset="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=480&amp;q=82 480w,
+                                     https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=800&amp;q=82 800w,
+                                     https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=82 1200w"
+                             sizes="(max-width: 720px) 92vw, 45vw"
+                             alt="A warm specialty coffee shop interior" loading="lazy" decoding="async">
+                        <figcaption>THE NOVA EXPERIENCE <span>✦</span></figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- 07. Animated coffee ticker -->
+            <div class="ticker" aria-hidden="true">
+                <div class="ticker-track">
+                    <span>Cappuccino ✦ Espresso ✦ Cafe Latte ✦ Iced Coffee ✦ Made with passion ✦</span>
+                    <span>Cappuccino ✦ Espresso ✦ Cafe Latte ✦ Iced Coffee ✦ Made with passion ✦</span>
+                </div>
+            </div>
+
+            <!-- 08. Scroll-driven cinematic film -->
+            <section class="film" id="film" aria-label="The coffee experience">
+                <div class="film-stage" id="filmStage">
+                    <div class="film-grid" aria-hidden="true"></div>
+                    <div class="film-top">
+                        <span>THE EXPERIENCE / BEAN TO CUP</span>
+                        <span id="filmCounter">01 / 03</span>
+                    </div>
+                    <div class="film-word" id="filmWord" aria-hidden="true">
+                        ORIGIN.
+                    </div>
+                    <canvas id="filmCanvas" aria-hidden="true"></canvas>
+                    <div class="film-copy" id="filmCopy">
+                        <span class="kicker" id="filmLabel">01 / THE ORIGIN</span>
+                        <h2 id="filmTitle">It starts<br/>with a seed.</h2>
+                        <p id="filmText">A world of flavor, hidden in one extraordinary little bean.</p>
+                    </div>
+                    <div class="film-bottom">
+                        <div class="film-chapters" aria-label="Film chapters">
+                            <button data-chapter="0" aria-current="step">01 Origin</button>
+                            <button data-chapter="1">02 Roast</button>
+                            <button data-chapter="2">03 Ritual</button>
+                        </div>
+                        <div class="film-meter">
+                            <i id="filmMeter"></i>
+                        </div>
+                        <span>SCROLL TO DIRECT THE FILM ↓</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 09. Interactive coffee lab -->
+            <section class="lab section" id="lab">
+                <div class="section-top reveal">
+                    <span>04 / THE NOVA LAB</span>
+                    <span>YOUR RULES. YOUR RITUAL.</span>
+                </div>
+                <div class="lab-title reveal">
+                    <h2>Make it <em>yours.</em></h2>
+                    <p>Mix, match, and create your own coffee.</p>
+                </div>
+                <div class="lab-grid">
+                    <div class="lab-art" id="labArt">
+                        <div class="lab-rings" aria-hidden="true"></div>
+                        <span class="lab-tag">LIVE / CUSTOM FORMULA</span>
+                        <canvas id="labCanvas" aria-hidden="true"></canvas>
+                        <div class="lab-readout">
+                            <div>
+                                <span id="labName">Espresso</span>
+                                <small id="labDetails">Regular · Original</small>
+                            </div>
+                            <strong id="labPrice">$3.00</strong>
+                        </div>
+                    </div>
+                    <form id="builder" class="builder">
+                        <label for="coffeeType">01 / THE BASE</label>
+                        <select id="coffeeType">
+                            <option value="espresso">Espresso</option>
+                            <option value="cappuccino">Cappuccino</option>
+                            <option value="latte">Cafe Latte</option>
+                            <option value="iced">Iced Coffee</option>
+                        </select>
+                        <fieldset>
+                            <legend>
+                                02 / THE SIZE
+                            </legend>
+                            <div class="sizes">
+                                <label><input checked name="size" type="radio" value="regular"/><span>R <small>Regular</small></span></label>
+                                <label><input name="size" type="radio" value="large"/><span>L <small>+$1.00</small></span></label>
+                                <label><input name="size" type="radio" value="extra"/><span>XL <small>+$1.75</small></span></label>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend>
+                                03 / THE EXTRAS
+                            </legend>
+                            <label class="extra"><input type="checkbox" value="Vanilla"/> Vanilla syrup <b>+$0.50</b></label>
+                            <label class="extra"><input type="checkbox" value="Caramel"/> Caramel syrup <b>+$0.75</b></label>
+                            <label class="extra"><input type="checkbox" value="Extra shot"/> Extra shot <b>+$1.00</b></label>
+                        </fieldset>
+                        <button class="cta" type="submit">Add your creation to bag <span>↗</span></button>
+                        <p class="note">Portfolio demo. No real purchases.</p>
+                    </form>
+                </div>
+            </section>
+
+            <!-- 10. Contact form (demo) -->
+            <section class="contact section" id="contact">
+                <div class="section-top reveal">
+                    <span>05 / SAY HELLO</span>
+                    <span>GOOD THINGS START HERE.</span>
+                </div>
+                <div class="contact-grid">
+                    <div class="reveal">
+                        <h2>Let's brew<br/><em>something.</em></h2>
+                        <p>A concept built for curious minds and coffee lovers.</p>
+                    </div>
+                    <form id="contactForm" class="contact-form reveal">
+                        <label for="name">Name</label>
+                        <input id="name" required placeholder="Your name">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" required placeholder="you@example.com">
+                        <label for="message">Message</label>
+                        <textarea id="message" required rows="3" placeholder="What's on your mind?"></textarea>
+                        <button class="cta">Send a message <span>↗</span></button>
+                        <p id="formStatus" role="status" class="note"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- 11. Footer and photography credit -->
+        <footer class="footer">
+            <div class="footer-top">
+                <span>INDEPENDENT COFFEE CULTURE.</span>
+                <a href="#home">BACK TO TOP ↑</a>
+            </div>
+            <div class="footer-logo" aria-hidden="true">
+                NOVA
+                <span>.</span>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> NOVA / Fictional portfolio concept</span>
+                <a href="https://unsplash.com/" target="_blank" rel="noopener">Photography: Unsplash ↗</a>
+            </div>
+        </footer>
+
+        <!-- 12. Shopping bag dialog -->
+        <dialog id="bag" aria-labelledby="bagTitle">
+            <div class="bag-head">
+                <div>
+                    <p class="kicker">YOUR RITUAL</p>
+                    <h2 id="bagTitle">Your bag.</h2>
+                </div>
+                <button id="bagClose" aria-label="Close bag">×</button>
+            </div>
+            <div id="bagItems"></div>
+            <div class="bag-foot">
+                <div>
+                    Subtotal
+                    <b id="bagTotal">$0.00</b>
+                </div>
+                <button id="checkout" class="cta">Preview order <span>↗</span></button>
+                <p class="note">Demo only. No payments or orders are sent.</p>
+            </div>
+        </dialog>
+
+        <!-- 13. Decorative cursor halo (desktop only) -->
+        <div class="cursor-halo" id="cursorHalo" aria-hidden="true"></div>
+
+        <!-- 14. Status notification -->
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>NOVA Coffee</title>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#160e09"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#dfad74" stroke-opacity=".5"/>
+  <path d="M17 45V19h5l19 19V19h5v26h-5L22 26v19z" fill="#f7ecdf"/>
+  <circle cx="50" cy="46" r="4" fill="#dfad74"/>
+</svg>
